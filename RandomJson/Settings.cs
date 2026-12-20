@@ -1,7 +1,7 @@
 ﻿using CommandLine;
 using Newtonsoft.Json;
 
-namespace RandamJson
+namespace RandomJson
 {
     /// <summary>
     /// 出力するJSONファイルを生成する条件についての設定です。

@@ -5,7 +5,7 @@ using System.IO;
 using System.Threading;
 using System.Threading.Tasks;
 
-namespace RandamJson
+namespace RandomJson
 {
     public class Outputer
     {

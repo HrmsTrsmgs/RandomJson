@@ -4,7 +4,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 
-namespace RandamJson
+namespace RandomJson
 {
     /// <summary>
     /// JSONに対応するデータをランダムに生成します。
@@ -32,7 +32,7 @@ namespace RandamJson
         Settings Settings { get; }
 
         /// <summary>
-        /// RandamJsonCreaterの新しいインスタンスを
+        /// RandomJsonCreaterの新しいインスタンスを
         /// </summary>
         /// <param name="settings"></param>
         /// <param name="seed"></param>

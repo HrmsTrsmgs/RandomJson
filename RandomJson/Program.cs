@@ -5,7 +5,7 @@ using System;
 using System.Diagnostics;
 using System.Threading.Tasks;
 
-namespace RandamJson
+namespace RandomJson
 {
     /// <summary>
     /// エントリーポイントです。
