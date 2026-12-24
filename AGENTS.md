@@ -22,3 +22,7 @@
 * サブエージェントへの委任は、委任機能を利用できる統括モデルから、実在する委任ツールで起動可能と確認できたモデルへだけ行う。起動できないモデル・環境では、統括が現在の設定のまま作業を担当し、モデルを無断で変更しない。RGRの担当割り当てと統括による代行は指定されたモデル方針に従う。
 
 複数項目を扱うチャットでは、Codexの作業完了・報告・レビュー依頼・判断や承認待ちの末尾に、全体の件数とともに作業ツリー名も示す。複数の作業ツリーを扱う場合は、リポジトリ名と作業ツリー名でそれぞれ示す。
+
+## Assessing existing structure
+
+Assess design soundness against responsibilities and constraints. Verify user approval from explicit instructions or records of their decisions. An existing structure alone establishes neither. Report design concerns when the rationale cannot be confirmed, such as a class split across multiple files.
